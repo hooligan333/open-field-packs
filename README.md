@@ -1,6 +1,6 @@
 # open-field packs by hooligan333
 
-Add-ons for the OP-1 Field on OS 1.7.3 with [open-field](https://github.com/LaP0573/open-field): synth engines, sequencers, a tuning tool, an effect, a meter pack and a small fix. Each pack is one file; its source, guide, screenshots and recordings are in its repository.
+Add-ons for the OP-1 Field on OS 1.7.3 with [open-field](https://github.com/LaP0573/open-field): synth engines, sequencers, a tuning tool, an effect, a meter pack and a small fix, and four more: a rhythm sequencer, a MIDI file recorder, a MIDI controller map and a drawn LFO. Each pack is one file; its source, guide, screenshots and recordings are in its repository.
 
 **[The same list as a page with audio players](https://hooligan333.github.io/open-field-packs/)**
 
@@ -15,6 +15,10 @@ Add-ons for the OP-1 Field on OS 1.7.3 with [open-field](https://github.com/LaP0
 | **meter** | 4 | tape and metronome | Meters other than 4/4: the metronome's accent, the count-in and the tape's bar lines, grid and jumps follow the meter. | [open-field-meter](https://github.com/hooligan333/open-field-meter) |
 | **endless midi** | 6 | sequencer | Record endless's steps from a MIDI keyboard at the pitches played, over its whole range, while shift is held. | [open-field-endless-midi](https://github.com/hooligan333/open-field-endless-midi) |
 | **pattern mode** | 1 | sequencer | The pattern sequencer keeps its play mode (backward, ping-pong or forward) over a restart. | [open-field-pattern-mode](https://github.com/hooligan333/open-field-pattern-mode) |
+| **euclid** | 4 | sequencer | A sequencer of Euclidean rhythms: four lanes for the synth and four for the drum, each with its own steps, hits, rotation and rate; twelve named rhythms; stop and start with a click of the second knob, or start it together with a tape recording. | [open-field-euclid](https://github.com/hooligan333/open-field-euclid) |
+| **midi capture** | 2 | tool | Keeps every note played and saves it, when asked, as a standard MIDI file. | [open-field-midi-capture](https://github.com/hooligan333/open-field-midi-capture) |
+| **midi buttons** | 3 | tool | The buttons of a MIDI controller press the unit's own keys, and its knobs or faders turn the unit's four knobs, as a small text file says. | [open-field-midi-buttons](https://github.com/hooligan333/open-field-midi-buttons) |
+| **scribble** | 1 | LFO layer | An LFO layer you draw: a line 1, 2, 4 or 8 bars long that moves one value of the sound's effect, or of a pack engine, in time with the tempo. | [open-field-scribble](https://github.com/hooligan333/open-field-scribble) |
 
 To put one on a unit: tick it on open-field's install page once it is listed there, or copy its `.pack` file into the unit's `packs` folder in disk mode and restart. Each repository's README says what was tried on a unit and what was not.
 
@@ -118,6 +122,38 @@ Record endless's steps from a MIDI keyboard at the pitches played, over its whol
 ![endless's screen after eight notes came in over MIDI](docs/media/endless-count-8.jpg)
 
 *Endless's screen after eight notes came in over MIDI (a photo of the unit's screen).*
+
+## euclid
+
+A sequencer of Euclidean rhythms: four lanes for the synth and four for the drum, each with its own steps, hits, rotation and rate; twelve named rhythms; stop and start with a click of the second knob, or start it together with a tape recording. [Repository and guide](https://github.com/hooligan333/open-field-euclid).
+
+![euclid's page on the synth, lane 1 chosen: 3 hits in 8 steps](docs/media/euclid-playing.png)
+
+*Euclid's page on the synth, lane 1 chosen: 3 hits in 8 steps (a frame from the op1emu emulator).*
+
+## midi capture
+
+Keeps every note played and saves it, when asked, as a standard MIDI file. [Repository and guide](https://github.com/hooligan333/open-field-midi-capture).
+
+![the unit's screen just after take 0001 was saved](docs/media/midi-capture-unit-photo-saved.png)
+
+*The unit's screen just after take 0001 was saved (a webcam photo of the unit).*
+
+## midi buttons
+
+The buttons of a MIDI controller press the unit's own keys, and its knobs or faders turn the unit's four knobs, as a small text file says. [Repository and guide](https://github.com/hooligan333/open-field-midi-buttons).
+
+![the map maker page as it opens in a browser without MIDI access](docs/media/midi-buttons-map-maker.png)
+
+*The map maker page as it opens in a browser without MIDI access (a screenshot of the map maker page in a browser; the pack has no page on the unit).*
+
+## scribble
+
+An LFO layer you draw: a line 1, 2, 4 or 8 bars long that moves one value of the sound's effect, or of a pack engine, in time with the tempo. [Repository and guide](https://github.com/hooligan333/open-field-scribble).
+
+![scribble's page, drawing with the pen down](docs/media/scribble-pen-down.png)
+
+*Scribble's page, drawing with the pen down (a frame from the op1emu emulator).*
 
 The recordings were played over MIDI by a script and recorded from the unit's own USB audio; only the level was changed.
 
